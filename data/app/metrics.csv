@@ -1,0 +1,5 @@
+metric,value
+C-index (full),0.6267912069284801
+C-index (baseline),0.6006188981306219
+C-index 95% CI low,0.6178589304109311
+C-index 95% CI high,0.6356759458528976

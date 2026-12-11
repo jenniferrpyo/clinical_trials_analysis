@@ -1,0 +1,12 @@
+step,reason,n_removed,n_remaining
+0,Master table (SQL population),0,115328
+0b,Withdrawn (set aside for sub-question 8),4094,111234
+1,Unknown status or not yet recruiting,18491,92743
+2,Missing start date or start date after snapshot date,881,91862
+3,Missing enrollment,1324,90538
+4,Completed with zero enrollment,79,90459
+5,End date on or before start date,68,90391
+5b,Completed or terminated with no recorded end date,3897,86494
+6,Individual or unknown sponsor,101,86393
+7,Duration over 20,169,86224
+8,Registered on or after end date (no at-risk time under left truncation),6580,79644
